@@ -1,0 +1,7 @@
+/.vscode/
+/.venv*/
+/datasets/
+/resultados/
+*.hdf5
+*.pyd
+*.whl
